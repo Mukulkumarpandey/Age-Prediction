@@ -147,12 +147,3 @@ Feel free to contribute to this project.
 For educational purposes only.
 
 
-## Output Preview
-
-![Output](output.png)
-
-    Your Output Image:
-
-    Here is the generated preview 👇
-
-    Age Prediction Output
